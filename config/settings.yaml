@@ -1,0 +1,15 @@
+data:
+  start_date: "2021-01-01"
+  end_date: "2024-12-31"
+  seed: 42
+
+forecast:
+  horizon_days: 90
+  train_test_split_days: 90
+
+paths:
+  raw_data: "data/raw/retail_sales.csv"
+  processed_data: "data/processed/sales_features.csv"
+  forecasts_dir: "outputs/forecasts"
+  reports_dir: "outputs/reports"
+  figures_dir: "outputs/figures"
